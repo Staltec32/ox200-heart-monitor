@@ -1,4 +1,4 @@
-﻿# OX200 Heart Monitor â€” Free ChoiceMMed OX200 / iChoiceR Web App (by Staltec32)
+﻿# OX200 Heart Monitor -” Free ChoiceMMed OX200 / iChoiceR Web App (by Staltec32)
 
 Free real-time **SpO2, Heart Rate (BPM), HRV & 60 FPS Medical Sweep PPG Oscilloscope** built specifically for **ChoiceMMed OX200 / iChoiceR** Bluetooth pulse oximeters (`FCC ID: WWIOX200`).
 
@@ -9,7 +9,7 @@ Works directly in **Google Chrome or Microsoft Edge** on **Windows, macOS, Linux
 
 ---
 
-## Key Features / CaracterÃ­sticas Principales
+## Key Features / Caracteristicas Principales
 - **Direct Web Bluetooth (`UUID 0000fee9`):** Auto-detects ChoiceMMed OX200 & `iChoiceR` oximeters without installing mobile apps or emulators.
 - **60 FPS Medical Sweep Oscilloscope:** Smooth HiDPI ICU-style sweep mode + scroll mode, plus Clinical Dark & Cyber HUD themes and Fullscreen mode.
 - **Live Metrics & Quality Check:** Real-time SpO2, BPM, RMSSD HRV, rhythm stability, interactive BPM trend graph, and optical motion/signal detector.
