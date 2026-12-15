@@ -1,4 +1,4 @@
-﻿# OX200 Heart Monitor -” Free ChoiceMMed OX200 / iChoiceR Web App (by Staltec32)
+﻿# OX200 Heart Monitor - Free ChoiceMMed OX200 / iChoiceR Web App (by Staltec32)
 
 Free real-time **SpO2, Heart Rate (BPM), HRV & 60 FPS Medical Sweep PPG Oscilloscope** built specifically for **ChoiceMMed OX200 / iChoiceR** Bluetooth pulse oximeters (`FCC ID: WWIOX200`).
 
